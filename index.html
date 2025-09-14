@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+           background-color: black;
+       
+        }
+
+        .container{
+            display: flex;
+            flex-direction: column;
+            color: white;
+            background-color: rgba(128, 128, 128, 0.096);
+           box-shadow: 0 4px 6px rgba(50, 50, 93, 0.11),
+          0 1px 3px rgba(0, 0, 0, 0.438);
+          width: 400px;
+          border: none;
+          height: 450px;
+       margin-top: 125px;
+       border-radius: 15px;
+       transition: transform 0.4s;
+        }
+        .container:hover{
+            transform: scale(1.1);
+            float: left;
+        }
+        .container h3{
+            font-family: Arial, Helvetica, sans-serif;
+            margin-left: 30px;
+          
+            font-size: medium;
+            font-style: italic;
+        }
+        .container h3::first-letter{
+            font-size: 30px;
+            color: red;
+        }
+        .container h1{
+            margin-top: -10px;
+            margin-left: 30px;
+            font-size: larger;
+        }
+        .container .offer{
+            display: flex;
+            margin-top: 15px;
+            background-color: rgba(128, 128, 128, 0.205);
+            color: red;
+            width: 140px;
+            height: 30px;
+            border-radius: 10px;
+            margin-left: 30px;
+            padding: 5px;
+        }
+        .container .offer h3{
+          margin-left: 0px;
+          margin-top: -0px;
+          font-size: smaller;
+        }
+        .container .offer p{
+            margin-top: 5px;
+            margin-left: 5px;
+            font-size: small;
+        }
+
+        .container button{
+            width: 245px;
+            margin-top: 20px;
+            margin-left: 30px;
+            height: 45px;
+            padding: 15px;
+            display: flexbox;
+            border-radius: 25px;
+border: none;
+font-family: sans-serif;
+font-weight: bolder;
+font-size: larger;
+        }
+        .container .font{
+            font-size: x-small;
+            margin-left: 30px;
+            margin-right: 30px;
+             margin-top: 20px;
+        }
+        .sec-container{
+             display: flex;
+            flex-direction: column;
+            color: white;
+            background-color: rgba(128, 128, 128, 0.096);
+
+            box-shadow: 0 4px 6px rgba(50, 50, 93, 0.11),
+          0 1px 3px rgba(0, 0, 0, 0.438);
+          width: 400px;
+          border: none;
+          height: 450px;
+       margin-top: 125px;
+       border-radius: 15px;
+       transition: transform 0.4s;
+       margin-bottom: 10px;
+        }
+        .sec-container:hover{
+            transform: scale(1.1);
+           
+        }
+        .sec-container .first{
+            width: 100px;
+            border-radius: 5px;
+            font-size: x-small;
+            font-weight: bolder;
+            height: 20px;
+            background-color: rgba(221, 160, 221, 0.514);
+        }
+        .sec-container h4{
+            margin-left: 30px;
+             font-size: small;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        .sec-container h2{
+             margin-top: -10px;
+            margin-left: 30px;
+            font-size: x-large;
+            color: rgba(221, 160, 221, 0.829);
+        }
+        .sec-container h3{
+             margin-left: 30px;
+             font-family: Arial, Helvetica, sans-serif;
+        font-size: medium;
+        margin-top: 2px;
+        }
+       #month {
+            margin-top: 2px;
+             margin-left: 30px;
+             font-weight: lighter;
+             color: rgba(255, 255, 255, 0.445);
+                         border-bottom: 2px solid rgba(255, 255, 255, 0.274);
+
+        }
+        .sec-container ul{
+            margin-top: -2px;
+            font-size: x-small;
+        }
+        .sec-container .second{
+             width: 245px;
+            margin-top: 20px;
+            margin-left: 30px;
+            height: 45px;
+            padding: 15px;
+            display: flexbox;
+            border-radius: 25px;
+border: none;
+font-family: sans-serif;
+font-weight: bolder;
+font-size: larger;
+background-color:  rgba(221, 160, 221, 0.829);
+        }
+        .sec-container .third{
+             width: 245px;
+            margin-top: 20px;
+            margin-left: 30px;
+            height: 45px;
+            padding: 15px;
+            display: flexbox;
+            border-radius: 25px;
+border: 1px solid white;
+font-family: sans-serif;
+font-weight: bolder;
+font-size: larger;
+color: white;
+background-color: black;
+        }
+        .sec-container .fonts{
+            font-size: x-small;
+            margin-left: 30px;
+            margin-right: 30px;
+             margin-top: 20px;
+        }
+        .sec-container .fourth{
+            background-color: rgba(153, 205, 50, 0.541);
+        width: 100px;
+            border-radius: 5px;
+            font-size: x-small;
+            font-weight: bolder;
+            height: 20px;
+        }
+        .sec-container .fifth{
+             width: 245px;
+            margin-top: 20px;
+            margin-left: 30px;
+            height: 45px;
+            padding: 15px;
+            display: flexbox;
+            border-radius: 25px;
+border: none;
+font-family: sans-serif;
+font-weight: bolder;
+font-size: larger;
+            background-color: rgba(153, 205, 50, 0.541);
+
+        }
+.sec-container .sixth{
+            background-color: rgba(255, 255, 0, 0.678);
+        width: 100px;
+            border-radius: 5px;
+            font-size: x-small;
+            font-weight: bolder;
+            height: 20px;
+        }
+       
+.sec-container .last{
+             width: 245px;
+            margin-top: 20px;
+            margin-left: 30px;
+            height: 45px;
+            padding: 15px;
+            display: flexbox;
+            border-radius: 25px;
+border: none;
+font-family: sans-serif;
+font-weight: bolder;
+font-size: larger;
+            background-color: rgba(255, 255, 0, 0.678);
+
+        }
+        main{
+            display: flex;
+           justify-content: space-around;
+         margin-left: 40px;
+        flex-direction: column;
+       
+        }
+        
+    </style>
+</head>
+<body>
+   <main>
+        <div class="container">
+<h3>Premium</h3>
+<h1><p>Listen Without Limits.Try 3 months of Premium Individual for $3 with Spotify.</p></h1>
+       <div class="offer"><h3><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#0000F5"><path d="M480-80q-33 0-56.5-23.5T400-160h160q0 33-23.5 56.5T480-80Zm0-420ZM160-200v-80h80v-280q0-83 50-147.5T420-792v-28q0-25 17.5-42.5T480-880q25 0 42.5 17.5T540-820v13q-11 22-16 45t-4 47q-10-2-19.5-3.5T480-720q-66 0-113 47t-47 113v280h320v-257q18 8 38.5 12.5T720-520v240h80v80H160Zm560-400q-50 0-85-35t-35-85q0-50 35-85t85-35q50 0 85 35t35 85q0 50-35 85t-85 35Z"/></svg> 
+        </h3><p>Offer ends in 9days</p>
+       </div>
+ <br/>
+ 
+ <button>Try 3 months for $3</button>
+<p class="font">$3 for 3 months,then $3per month after .Offer only available if you haven't try Premium before and you subscribe via Spotify.Offers via Google Play may differ. <ins>Terms apply.</ins>Offer ends 23 September 2025.</p>
+</div>
+<hr/>
+    <div class="sec-container">
+<button class="first"> $3 for 3 months</button>
+<h4>Premium</h4>
+<h2>Individual</h2>
+<h3>$3 for 3 months</h3>
+<p id="month">$3/month after</p>
+<hr/>
+<ul>
+    <li>Upto 6 Premium accounts</li>
+    <li>Control content marked as explicit</li>
+    <li>Cancel anytime</li>
+    <li>Subscribe or one-time payment</li>
+</ul>
+<button  class="second">Try 2 months for $3</button>
+<button class="third">One-time payment</button>
+<p class="fonts">$3 for 3 months,then $3per month after .
+    Offer only available if you haven't try Premium before
+     and you subscribe via Spotify.Offers via Google Play
+      may differ. <ins>Terms apply.</ins>
+      Offer ends 23 September 2025.</p>
+    </div>
+<hr/>
+
+    <div class="sec-container">
+<button class="fourth"> $6 for 6 months</button>
+<br/>
+<h2>Group</h2>
+<h3>$6 for 6 months</h3>
+<p id="month">$6/month after</p>
+<hr/>
+<ul>
+    <li>Upto 6 Premium accounts</li>
+    <li>Control content marked as explicit</li>
+    <li>Cancel anytime</li>
+    <li>Subscribe or one-time payment</li>
+</ul>
+<button  class="fifth">Try 2 months for $3</button>
+<button class="third">One-time payment</button>
+<p class="fonts">$6 for 6 months,then $6per month after .
+    Offer only available if you haven't try Premium before
+     and you subscribe via Spotify.Offers via Google Play
+      may differ. <ins>Terms apply.</ins>
+      Offer ends 23 September 2025.</p>
+    </div>
+<hr/>
+
+    <div class="sec-container">
+<button class="sixth"> $1.5 for 2 months</button>
+<br/>
+<h2>Duo</h2>
+<h3>$1.5 for 2 months</h3>
+<p id="month">$1.5/month after</p>
+<hr/>
+<ul>
+    <li>2 Premium accounts</li>
+     <li>Cancel anytime</li>
+    <li>Subscribe or one-time payment</li>
+</ul>
+<button  class="last">Try 2 months for $3</button>
+<button class="third">One-time payment</button>
+<p class="fonts">$1.5 for 2 months,then $1.5 per month after .
+    Offer only available if you haven't try Premium before
+     and you subscribe via Spotify.Offers via Google Play
+      may differ. <ins>Terms apply.</ins>
+      Offer ends 23 September 2025.</p>
+      <hr/>
+
+    </div>
+   </main>
+</body>
+</html>
